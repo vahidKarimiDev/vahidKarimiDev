@@ -2,20 +2,19 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img src="assets/hero-light.svg" alt="Vahid Karimi — Web Developer and Software Engineering" width="100%" />
+    <img src="assets/hero-light.svg" alt="Vahid Karimi — Software Engineer" width="100%" />
   </picture>
 </div>
 
 ## Hey, I'm Vahid 👋
 
-I'm a **web developer** from **Zahedan, Iran**, working where **software engineering, clean interfaces, and education** meet. I enjoy turning complicated ideas into fast, human-friendly experiences — especially **RTL-first tools** that make learning feel lighter.
+I'm a **software engineer** from **Zahedan, Iran**, focused on **web development, clean interfaces, and education**. I enjoy turning complicated ideas into fast, human-friendly experiences — especially **RTL-first tools** that make learning feel lighter.
 
 I care about the details that make software feel effortless: clear typography, thoughtful interactions, accessible layouts, and code that stays easy to maintain. Lately, I've been exploring how **AI** can support learning without getting in the way.
 
 - 🎯 **Focus:** clean interfaces, thoughtful RTL experiences, and tools that make learning click
 - 🌱 **Exploring:** AI-assisted learning, offline-first PWAs, and modern web tooling
 - 🤝 **Open to:** Collaborations on education-tech and open-source projects
-- ⚡ **Fun fact:** I was born on **29 October**, and my nickname `</01110110>` is simply `v` in binary
 
 ## Toolbox
 
@@ -59,9 +58,7 @@ Have an idea for a web project, an education-tech tool, or an open-source collab
 
 <div dir="rtl" align="right">
 
-سلام! من **وحید کریمی** هستم؛ توسعه‌دهندهٔ وب از زاهدان، ایران. اینجا روی مهندسی نرم‌افزار، رابط‌های کاربری تمیز و ابزارهایی کار می‌کنم که یادگیری را ساده‌تر می‌کنند — با تمرکز روی رابط‌های راست‌به‌چپ، تجربه‌های سریع و روان، و کاربرد هوشمندانهٔ هوش مصنوعی در یادگیری.
-
-🎂 ۲۹ اکتبر · 🏷️ لقب: <code dir="ltr">&lt;/01110110&gt;</code> (همان <code dir="ltr">v</code> در باینری) · 💬 فارسی / انگلیسی
+سلام! من **وحید کریمی** هستم؛ مهندس نرم‌افزار از زاهدان، ایران. اینجا روی توسعهٔ وب، رابط‌های کاربری تمیز و ابزارهایی کار می‌کنم که یادگیری را ساده‌تر می‌کنند — با تمرکز روی رابط‌های راست‌به‌چپ، تجربه‌های سریع و روان، و کاربرد هوشمندانهٔ هوش مصنوعی در یادگیری.
 
 برای همکاری یا گفت‌وگو، در [تلگرام](https://t.me/v01100001hid) پیام بده.
 
