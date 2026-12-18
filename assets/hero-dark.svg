@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-labelledby="title desc">
+  <title id="title">Vahid Karimi — Web Developer &amp; Software Engineering</title>
+  <desc id="desc">Profile banner for Vahid Karimi. A dark code card shows: const vahid = { name: "Vahid Karimi", role: "Web Developer", study: "Software Engineering", nickname: "&lt;/01110110&gt;", birthday: "29 October", status: 200, ok: true }, with a blinking cursor and a 200 OK badge.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0C1426"/>
+      <stop offset="1" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818CF8" stop-opacity="0.55"/>
+      <stop offset="0.45" stop-color="#1B2538"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="64" y1="0" x2="660" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC"/><stop offset="0.34" stop-color="#F8FAFC"/><stop offset="0.66" stop-color="#A5B4FC"/><stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <linearGradient id="nameGradMobile" x1="64" y1="0" x2="850" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC"/><stop offset="0.34" stop-color="#F8FAFC"/><stop offset="0.66" stop-color="#A5B4FC"/><stop offset="1" stop-color="#5EEAD4"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6366F1" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#14B8A6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#14B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cardBg" x1="744" y1="34" x2="1138" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#101B31"/>
+      <stop offset="1" stop-color="#0A1120"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="360" rx="28"/>
+    </clipPath>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono, .code, .ln { font-family: 'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .code { white-space: pre; }
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
+    .glow { animation: breathe 9s ease-in-out infinite alternate; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes breathe { from { opacity: 0.78; } to { opacity: 1; } }
+    .mobile { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .glow { animation: none !important; }
+      .cursor { opacity: 1; }
+    }
+    @media (max-width: 740px) {
+      .desktop { display: none; }
+      .mobile { display: inline; }
+    }
+  </style>
+
+  <!-- Base surface -->
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+
+  <g clip-path="url(#clip)">
+    <g class="glow">
+      <circle cx="1040" cy="-30" r="430" fill="url(#glowA)"/>
+      <circle cx="120" cy="390" r="380" fill="url(#glowB)"/>
+    </g>
+
+    <!-- Desktop layout -->
+    <g class="desktop">
+      <!-- Kicker -->
+      <circle cx="70" cy="79" r="10" fill="none" stroke="#5EEAD4" stroke-opacity="0.3" stroke-width="1.5"/>
+      <circle cx="70" cy="79" r="4.5" fill="#5EEAD4"/>
+      <text x="90" y="85.5" class="mono" font-size="17" font-weight="700" letter-spacing="2.6" fill="#A9B7CC">HELLO, WORLD <tspan fill="#5EEAD4">—</tspan> I'M</text>
+
+      <!-- Name -->
+      <text x="64" y="174" class="sans" font-size="90" font-weight="800" letter-spacing="-2.5" fill="url(#nameGrad)">Vahid Karimi</text>
+
+      <!-- Role -->
+      <text x="66" y="227" class="sans" font-size="23" fill="#A9B7CC"><tspan fill="#9DB0FF" font-weight="700">Web Developer</tspan><tspan fill="#7C8BA1">  ·  </tspan><tspan font-weight="600">Software Engineering</tspan></text>
+
+      <!-- Tagline -->
+      <text x="64" y="282" class="sans" font-size="24" fill="#A9B7CC">Clean web experiences &amp; learning tools that click.</text>
+
+      <!-- Meta -->
+      <path d="M75 314.5c-4.7 0-8.5 3.8-8.5 8.5 0 6.4 8.5 14.8 8.5 14.8s8.5-8.4 8.5-14.8c0-4.7-3.8-8.5-8.5-8.5zm0 11.5a3 3 0 1 1 0-6 3 3 0 0 1 0 6z" fill="#7C8BA1"/>
+      <text x="92" y="332" class="sans" font-size="17.5" fill="#7C8BA1">Zahedan, Iran<tspan fill="#9DB0FF" dx="9">·</tspan><tspan dx="9" fill="#A9B7CC" font-weight="600">Open to collaboration</tspan></text>
+
+      <!-- Code card -->
+      <rect x="744" y="34" width="394" height="296" rx="18" fill="url(#cardBg)" stroke="#243248" stroke-width="1.5" filter="url(#shadow)"/>
+      <circle cx="768" cy="58" r="5.5" fill="#FF5F57"/>
+      <circle cx="788" cy="58" r="5.5" fill="#FEBC2E"/>
+      <circle cx="808" cy="58" r="5.5" fill="#28C840"/>
+      <text x="828" y="62.5" class="mono" font-size="15" font-weight="600" fill="#94A3B8">vahid.json</text>
+      <circle cx="1053" cy="57" r="4" fill="#34D399"/>
+      <text x="1116" y="62" text-anchor="end" class="mono" font-size="14" font-weight="600" fill="#34D399">200 OK</text>
+      <line x1="745" y1="78" x2="1137" y2="78" stroke="#1C2A40" stroke-width="1.2"/>
+      <text x="781" y="105" text-anchor="end" class="ln" font-size="13" fill="#44546C">01</text>
+      <text x="800" y="105" class="code" font-size="16" xml:space="preserve"><tspan fill="#C4B5FD">const</tspan><tspan fill="#E2E8F0"> </tspan><tspan fill="#E2E8F0">vahid</tspan><tspan fill="#E2E8F0"> </tspan><tspan fill="#8090A8">=</tspan><tspan fill="#E2E8F0"> </tspan><tspan fill="#8090A8">{</tspan></text>
+      <text x="781" y="129.5" text-anchor="end" class="ln" font-size="13" fill="#44546C">02</text>
+      <text x="800" y="129.5" class="code" font-size="16" xml:space="preserve"><tspan fill="#E2E8F0">  </tspan><tspan fill="#7DD3FC">name</tspan><tspan fill="#8090A8">: </tspan><tspan fill="#86EFAC">"Vahid Karimi"</tspan><tspan fill="#8090A8">,</tspan></text>
+      <text x="781" y="154" text-anchor="end" class="ln" font-size="13" fill="#44546C">03</text>
+      <text x="800" y="154" class="code" font-size="16" xml:space="preserve"><tspan fill="#E2E8F0">  </tspan><tspan fill="#7DD3FC">role</tspan><tspan fill="#8090A8">: </tspan><tspan fill="#86EFAC">"Web Developer"</tspan><tspan fill="#8090A8">,</tspan></text>
+      <text x="781" y="178.5" text-anchor="end" class="ln" font-size="13" fill="#44546C">04</text>
+      <text x="800" y="178.5" class="code" font-size="16" xml:space="preserve"><tspan fill="#E2E8F0">  </tspan><tspan fill="#7DD3FC">study</tspan><tspan fill="#8090A8">: </tspan><tspan fill="#86EFAC">"Software Engineering"</tspan><tspan fill="#8090A8">,</tspan></text>
+      <text x="781" y="203" text-anchor="end" class="ln" font-size="13" fill="#44546C">05</text>
+      <text x="800" y="203" class="code" font-size="16" xml:space="preserve"><tspan fill="#E2E8F0">  </tspan><tspan fill="#7DD3FC">nickname</tspan><tspan fill="#8090A8">: </tspan><tspan fill="#86EFAC">"&lt;/</tspan><tspan fill="#FDE68A">01110110</tspan><tspan fill="#86EFAC">&gt;"</tspan><tspan fill="#8090A8">,</tspan></text>
+      <text x="781" y="227.5" text-anchor="end" class="ln" font-size="13" fill="#44546C">06</text>
+      <text x="800" y="227.5" class="code" font-size="16" xml:space="preserve"><tspan fill="#E2E8F0">  </tspan><tspan fill="#7DD3FC">birthday</tspan><tspan fill="#8090A8">: </tspan><tspan fill="#86EFAC">"29 October"</tspan><tspan fill="#8090A8">,</tspan></text>
+      <text x="781" y="252" text-anchor="end" class="ln" font-size="13" fill="#44546C">07</text>
+      <text x="800" y="252" class="code" font-size="16" xml:space="preserve"><tspan fill="#E2E8F0">  </tspan><tspan fill="#7DD3FC">status</tspan><tspan fill="#8090A8">: </tspan><tspan fill="#FDBA74">200</tspan><tspan fill="#8090A8">,</tspan></text>
+      <text x="781" y="276.5" text-anchor="end" class="ln" font-size="13" fill="#44546C">08</text>
+      <text x="800" y="276.5" class="code" font-size="16" xml:space="preserve"><tspan fill="#E2E8F0">  </tspan><tspan fill="#7DD3FC">ok</tspan><tspan fill="#8090A8">: </tspan><tspan fill="#FDBA74">true</tspan><tspan fill="#8090A8">,</tspan><tspan class="cursor" fill="#5EEAD4">▌</tspan></text>
+      <text x="781" y="301" text-anchor="end" class="ln" font-size="13" fill="#44546C">09</text>
+      <text x="800" y="301" class="code" font-size="16" xml:space="preserve"><tspan fill="#8090A8">};</tspan></text>
+    </g>
+
+    <!-- Mobile layout (shown when the image renders narrower than 740px) -->
+    <g class="mobile">
+      <circle cx="75" cy="103" r="14" fill="none" stroke="#5EEAD4" stroke-opacity="0.3" stroke-width="2"/>
+      <circle cx="75" cy="103" r="6" fill="#5EEAD4"/>
+      <text x="100" y="114" class="mono" font-size="34" font-weight="700" letter-spacing="3.4" fill="#A9B7CC">HELLO, WORLD <tspan fill="#5EEAD4">—</tspan> I'M</text>
+      <text x="1136" y="114" text-anchor="end" class="mono" font-size="34" font-weight="700" fill="#5EEAD4">&lt;/01110110&gt;</text>
+
+      <text x="64" y="230" class="sans" font-size="128" font-weight="800" letter-spacing="-3.5" fill="url(#nameGradMobile)">Vahid Karimi</text>
+
+      <text x="68" y="294" class="sans" font-size="43" fill="#A9B7CC"><tspan fill="#9DB0FF" font-weight="700">Web Developer</tspan><tspan fill="#7C8BA1">  ·  </tspan><tspan font-weight="600">Software Engineering</tspan></text>
+
+      <rect x="68" y="320" width="168" height="8" rx="4" fill="url(#barGrad)"/>
+    </g>
+  </g>
+
+  <!-- Border -->
+  <rect x="0.75" y="0.75" width="1198.5" height="358.5" rx="27.25" fill="none" stroke="url(#border)" stroke-width="1.5"/>
+</svg>
